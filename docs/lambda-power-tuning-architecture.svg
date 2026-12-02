@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120"><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#46576b" stroke-width="1.4"/></marker></defs><rect width="1600" height="1120" fill="white"/><style>text{font-family:Arial,sans-serif;fill:#16324f}.title{font-size:32px;font-weight:700}.sub{font-size:18px;fill:#56687b}.lane{font-size:18px;font-weight:700;letter-spacing:1px}.name{font-size:20px;font-weight:700}.detail{font-size:16px;fill:#56687b}.edge{font-size:16px;fill:#34495e}</style>
+<text x="65" y="62" class="title" text-anchor="start">Automated Lambda Power Tuning &amp; Cost Optimization</text>
+<text x="65" y="96" class="sub" text-anchor="start">Proposed reference architecture • Performance benchmarking, API validation and governed configuration updates</text>
+<rect x="45" y="140" width="1510" height="250" rx="16" fill="#f7f9fc" stroke="#dce4ee"/>
+<text x="70" y="176" class="lane" text-anchor="start">01  APPLICATION &amp; API VALIDATION</text>
+<rect x="45" y="425" width="1510" height="250" rx="16" fill="#f7f9fc" stroke="#dce4ee"/>
+<text x="70" y="461" class="lane" text-anchor="start">02  LAMBDA BENCHMARKING</text>
+<rect x="45" y="710" width="1510" height="245" rx="16" fill="#f7f9fc" stroke="#dce4ee"/>
+<text x="70" y="746" class="lane" text-anchor="start">03  AUTOMATION &amp; RESULTS</text>
+<rect x="85" y="220" width="290" height="110" rx="12" fill="white" stroke="#cdd8e4" stroke-width="1.5"/><rect x="103" y="242" width="48" height="48" rx="8" fill="#ef8a20"/>
+<text x="127" y="274" text-anchor="middle" style="font-size:27px;fill:white;font-family:Arial">P</text>
+<text x="167" y="263" class="name" text-anchor="start">Postman</text>
+<text x="167" y="288" class="detail" text-anchor="start">API test collections</text>
+<rect x="535" y="220" width="275" height="110" rx="12" fill="white" stroke="#cdd8e4" stroke-width="1.5"/><rect x="553" y="242" width="48" height="48" rx="8" fill="#8552d6"/>
+<text x="577" y="274" text-anchor="middle" style="font-size:27px;fill:white;font-family:Arial">API</text>
+<text x="617" y="263" class="name" text-anchor="start">API Gateway</text>
+<text x="617" y="288" class="detail" text-anchor="start">HTTP API entry point</text>
+<rect x="975" y="220" width="250" height="110" rx="12" fill="white" stroke="#cdd8e4" stroke-width="1.5"/><rect x="993" y="242" width="48" height="48" rx="8" fill="#ed8613"/>
+<text x="1017" y="274" text-anchor="middle" style="font-size:27px;fill:white;font-family:Arial">λ</text>
+<text x="1057" y="263" class="name" text-anchor="start">AWS Lambda</text>
+<text x="1057" y="288" class="detail" text-anchor="start">Application logic</text>
+<rect x="1310" y="220" width="210" height="110" rx="12" fill="white" stroke="#cdd8e4" stroke-width="1.5"/><rect x="1328" y="242" width="48" height="48" rx="8" fill="#b333cf"/>
+<text x="1352" y="274" text-anchor="middle" style="font-size:27px;fill:white;font-family:Arial">DB</text>
+<text x="1392" y="263" class="name" text-anchor="start">DynamoDB</text>
+<text x="1392" y="288" class="detail" text-anchor="start">Data storage</text>
+<path d="M375 275H535" fill="none" stroke="#46576b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="455" y="257" class="edge" text-anchor="middle">API requests</text>
+<path d="M810 275H975" fill="none" stroke="#46576b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="892" y="257" class="edge" text-anchor="middle">Invokes</text>
+<path d="M1225 275H1310" fill="none" stroke="#46576b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="1267" y="257" class="edge" text-anchor="middle">CRUD</text>
+<text x="1120" y="200" class="detail" text-anchor="middle">Application stack deployed through infrastructure as code</text>
+<rect x="535" y="505" width="350" height="110" rx="12" fill="white" stroke="#cdd8e4" stroke-width="1.5"/><rect x="553" y="527" width="48" height="48" rx="8" fill="#df277c"/>
+<text x="577" y="559" text-anchor="middle" style="font-size:27px;fill:white;font-family:Arial">SF</text>
+<text x="617" y="548" class="name" text-anchor="start">AWS Step Functions</text>
+<text x="617" y="573" class="detail" text-anchor="start">Power Tuning state machine</text>
+<path d="M885 560H1100V330" fill="none" stroke="#46576b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="1280" y="535" class="edge" text-anchor="middle">Invokes Lambda at</text>
+<text x="1280" y="560" class="edge" text-anchor="middle">different memory settings</text>
+<rect x="85" y="505" width="290" height="110" rx="12" fill="white" stroke="#cdd8e4" stroke-width="1.5"/><rect x="103" y="527" width="48" height="48" rx="8" fill="#ef8a20"/>
+<text x="127" y="559" text-anchor="middle" style="font-size:27px;fill:white;font-family:Arial">N</text>
+<text x="167" y="548" class="name" text-anchor="start">Newman</text>
+<text x="167" y="573" class="detail" text-anchor="start">Runs Postman collections</text>
+<rect x="85" y="800" width="350" height="110" rx="12" fill="white" stroke="#cdd8e4" stroke-width="1.5"/><rect x="103" y="822" width="48" height="48" rx="8" fill="#31475f"/>
+<text x="127" y="854" text-anchor="middle" style="font-size:27px;fill:white;font-family:Arial">GH</text>
+<text x="167" y="843" class="name" text-anchor="start">GitHub Actions</text>
+<text x="167" y="868" class="detail" text-anchor="start">Optimization pipeline</text>
+<rect x="1180" y="800" width="340" height="110" rx="12" fill="white" stroke="#cdd8e4" stroke-width="1.5"/><rect x="1198" y="822" width="48" height="48" rx="8" fill="#39883d"/>
+<text x="1222" y="854" text-anchor="middle" style="font-size:27px;fill:white;font-family:Arial">S3</text>
+<text x="1262" y="843" class="name" text-anchor="start">Amazon S3</text>
+<text x="1262" y="868" class="detail" text-anchor="start">Performance &amp; test results</text>
+<path d="M260 800V615" fill="none" stroke="#46576b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="280" y="695" class="edge" text-anchor="start">Runs Newman</text>
+<path d="M230 505V330" fill="none" stroke="#46576b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="250" y="420" class="edge" text-anchor="start">Executes API tests</text>
+<path d="M435 835H710V615" fill="none" stroke="#46576b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="710" y="755" class="edge" text-anchor="middle">Triggers tuning workflow</text>
+<path d="M435 880H1180" fill="none" stroke="#46576b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="810" y="862" class="edge" text-anchor="middle">Stores benchmark and API test results</text>
+<path d="M435 805H1540V405H1170V330" fill="none" stroke="#46576b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="1360" y="455" class="edge" text-anchor="middle">Optional memory update</text>
+<text x="1360" y="479" class="edge" text-anchor="middle">Approval-gated</text>
+<text x="260" y="938" class="detail" text-anchor="middle">AWS authentication: OIDC + IAM role</text>
+<text x="65" y="1000" class="lane" text-anchor="start">Two complementary checks</text>
+<text x="65" y="1032" class="sub" text-anchor="start">Power Tuning: Lambda resource efficiency.  •  Postman/Newman: API → Lambda → DynamoDB behavior.</text>
+<text x="65" y="1075" class="detail" text-anchor="start">Design only — deployment and automated execution are proposed capabilities.</text>
+</svg>
